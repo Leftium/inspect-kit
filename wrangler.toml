@@ -1,6 +1,7 @@
 name = "inspect-kit"
 main = ".svelte-kit/cloudflare/_worker.js"
 compatibility_date = "2025-07-08"
+compatibility_flags = ["nodejs_compat"]
 # workers_dev = true
 
 # [build]
